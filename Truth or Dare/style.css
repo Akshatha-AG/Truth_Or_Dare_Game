@@ -1,0 +1,91 @@
+*{
+    margin : 0px;
+    padding : 0px;
+}
+
+body{
+    background-color: rgb(246, 165, 135);
+    color: rgb(246, 165, 135);
+    text-align: center;
+}
+
+h1{
+    font-size: 40px;
+    background-color: rgb(64, 64, 217);
+    
+}
+
+h3{
+    margin-top: 20px;
+    font-size: 30px;
+    background-color: rgb(64, 64, 217);
+}
+
+.truth, .dare{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 250px;
+    width: 250px;
+    border-radius: 50%;
+    background-color: rgb(64, 64, 217);
+    font-size: 40px;
+    margin-top: 20px;
+    margin-left: 40px;
+    
+   animation: myAnimation 2s linear 2s infinite normal;
+    /* animation: myAnimation2 2s linear 2s infinite normal; */
+}
+
+@keyframes myAnimation {
+    from{font-size: 40px;}
+    to {font-size: 55px;}
+}
+
+@keyframes myAnimation2 {
+    from{height: 60px;}
+    to {height: 80px;}
+}
+
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.first, .second{
+    height: 400px;
+    width: 800px;
+    background-color: rgb(246, 165, 135);
+    margin-right: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contain{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.b, .c{
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    background-color: rgb(246, 165, 135);
+    margin-left: 10px;
+    /* //transform: translateY(50px); */
+    animation: myAnimation2 2s linear 2s infinite normal;
+    color: rgb(246, 165, 135);
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.task{
+    margin-top: 20px;
+    font-size: 30px;
+    color: black;
+}
